@@ -1,43 +1,59 @@
-# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+############################
+# Angular / Node
+############################
 
-# Compiled output
+/Frontend/**/node_modules/
+**/node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
 /dist
 /tmp
 /out-tsc
-/bazel-out
+/.angular/cache
+/angular/cache/
 
-# Node
-/node_modules
-npm-debug.log
-yarn-error.log
+############################
+# .NET / Visual Studio
+############################
 
-# IDEs and editors
-.idea/
-.project
-.classpath
-.c9/
-*.launch
-.settings/
-*.sublime-workspace
+# Build outputs
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+**/publish/
+**/packages/
 
-# Visual Studio Code
+# VS files
+.vs/
 .vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
-.history/*
 
-# Miscellaneous
-/.angular/cache
-.sass-cache/
-/connect.lock
-/coverage
-/libpeerconnection.log
-testem.log
-/typings
-
-# System files
+############################
+# OS Files
+############################
 .DS_Store
 Thumbs.db
-.vs/
+
+############################
+# Misc
+############################
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sublime-workspace
+*.env
+.env
+.env.*
+.history/
+coverage/
+connect.lock
+libpeerconnection.log
+testem.log
+typings/
