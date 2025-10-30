@@ -1,0 +1,16 @@
+<div class="min-h-screen bg-gray-50 dark:bg-[#121212] p-6 transition-all duration-300">
+  <mat-toolbar color="primary" class="rounded-lg flex justify-between">
+    <span class="text-lg font-semibold">💱 Currency Converter</span>
+
+    <mat-slide-toggle color="accent" [checked]="darkMode" (change)="toggleDarkMode($event.checked)"
+      class="flex items-center gap-2">
+      {{ darkMode ? 'Dark Mode' : 'Light Mode' }}
+    </mat-slide-toggle>
+
+  </mat-toolbar>
+
+  <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+    <app-conversion (converted)="onConverted()"></app-conversion>
+    <app-history #historyComp></app-history>
+  </div>
+</div>

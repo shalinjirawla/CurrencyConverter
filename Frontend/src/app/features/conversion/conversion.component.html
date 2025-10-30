@@ -1,0 +1,48 @@
+<mat-card class="p-4">
+  <h2 class="text-lg font-semibold mb-4">Currency Conversion</h2>
+
+  <!-- Global loading spinner -->
+  <div *ngIf="loading" class="absolute inset-0 bg-black/40 backdrop-blur-md flex items-center justify-center z-50">
+    <mat-progress-spinner mode="indeterminate"></mat-progress-spinner>
+  </div>
+
+  <form #currencyForm="ngForm" (ngSubmit)="convert()" class="flex flex-col gap-4">
+    
+    <mat-form-field>
+      <mat-label>Amount</mat-label>
+      <input matInput type="number" [(ngModel)]="amount" name="amount" required min="0.01" #amountCtrl="ngModel">
+      <mat-error *ngIf="amountCtrl.invalid && (amountCtrl.dirty || amountCtrl.touched)">
+        <ng-container *ngIf="amountCtrl.errors?.['required']">Amount is required</ng-container>
+        <ng-container *ngIf="amountCtrl.errors?.['min']">Amount must be greater than 0</ng-container>
+      </mat-error>
+    </mat-form-field>
+
+    <div class="flex gap-4">
+      <mat-form-field class="flex-1">
+        <mat-label>Source Currency</mat-label>
+        <mat-select [(ngModel)]="fromCurrency" name="fromCurrency" required>
+          <mat-option *ngFor="let c of currencies" [value]="c.code">{{ c.code }} - {{ c.name }}</mat-option>
+        </mat-select>
+      </mat-form-field>
+
+      <mat-form-field class="flex-1">
+        <mat-label>Target Currency</mat-label>
+        <mat-select [(ngModel)]="toCurrency" name="toCurrency" required>
+          <mat-option *ngFor="let c of currencies" [value]="c.code">{{ c.code }} - {{ c.name }}</mat-option>
+        </mat-select>
+      </mat-form-field>
+    </div>
+
+    <button mat-raised-button color="primary" [disabled]="currencyForm.invalid || loading">
+      {{ loading ? 'Processing...' : 'Convert' }}
+    </button>
+
+    <div *ngIf="result" class="mt-4 text-center bg-green-100 p-2 rounded">
+      <p class="text-lg font-bold">
+        {{ result.fromAmount }} {{ result.fromCurrency }} = {{ result.toAmount }} {{ result.toCurrency }}
+      </p>
+      <small>Exchange Rate: {{ result.exchangeRate }}</small>
+    </div>
+
+  </form>
+</mat-card>

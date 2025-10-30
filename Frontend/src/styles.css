@@ -1,0 +1,129 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* 🌙 Dark Mode Global Theme */
+body.dark {
+  background-color: #121212 !important;
+  color: #e0e0e0 !important;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ✅ Mat-Card and General Text */
+body.dark .mat-mdc-card {
+  background-color: #1e1e1e !important;
+  color: #fff !important;
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.08) !important;
+}
+
+/* ✅ Headings and Table Text */
+body.dark h1, body.dark h2, body.dark h3,
+body.dark h4, body.dark h5, body.dark h6,
+body.dark p, body.dark span, body.dark th,
+body.dark td, body.dark label, body.dark small {
+  color: #fff !important;
+}
+
+/* ✅ Mat Input Fields */
+body.dark .mat-mdc-text-field-wrapper {
+  background-color: #2a2a2a !important;
+  border-radius: 6px !important;
+}
+
+body.dark .mat-mdc-input-element {
+  color: #ffffff !important;
+  caret-color: #3b82f6 !important;
+}
+
+body.dark .mat-mdc-form-field-label {
+  color: #bdbdbd !important;
+}
+
+body.dark .mat-mdc-form-field-subscript-wrapper {
+  color: #f87171 !important;
+}
+
+/* ✅ Mat Select + Dropdown */
+body.dark .mat-mdc-select-trigger {
+  color: #fff !important;
+}
+
+body.dark .mat-mdc-select-panel {
+  background-color: #2a2a2a !important;
+  color: #fff !important;
+}
+
+body.dark .mat-mdc-option {
+  color: #fff !important;
+}
+
+body.dark .mat-mdc-option:hover,
+body.dark .mat-mdc-option.mdc-list-item--selected {
+  background-color: #3a3a3a !important;
+}
+
+/* ✅ Mat Table */
+body.dark .mat-mdc-table {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+}
+
+body.dark .mat-mdc-header-row {
+  background-color: #272727 !important;
+}
+
+body.dark .mat-mdc-header-cell {
+  color: #e0e0e0 !important;
+}
+
+body.dark .mat-mdc-cell {
+  color: #ffffff !important;
+}
+
+/* ✅ Mat Paginator */
+body.dark .mat-mdc-paginator {
+  background-color: #1e1e1e !important;
+  color: #fff !important;
+}
+
+body.dark .mat-mdc-paginator-icon {
+  fill: #fff !important;
+}
+
+body.dark .mat-mdc-icon-button {
+  color: #fff !important;
+}
+
+/* ✅ Mat Toolbar */
+body.dark .mat-toolbar {
+  background-color: #272727 !important;
+  color: #fff !important;
+}
+
+/* ✅ Buttons */
+body.dark .mat-mdc-raised-button:not([disabled]) {
+  color: #fff !important;
+}
+
+body.dark .mat-mdc-raised-button.mat-primary {
+  background-color: #3b82f6 !important;
+}
+
+body.dark .mat-mdc-raised-button.mat-primary:hover {
+  background-color: #2563eb !important;
+}
+
+/* ✅ Success/Result Box */
+body.dark .bg-green-100 {
+  background-color: #1b4332 !important;
+  color: #d8f3dc !important;
+}
+
+/* ✅ Slide Toggle */
+body.dark .mat-mdc-slide-toggle-bar {
+  background-color: #555 !important;
+}
+

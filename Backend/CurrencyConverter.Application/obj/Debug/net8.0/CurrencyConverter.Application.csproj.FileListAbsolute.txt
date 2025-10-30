@@ -1,0 +1,15 @@
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\bin\Debug\net8.0\CurrencyConverter.Application.deps.json
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\bin\Debug\net8.0\CurrencyConverter.Application.dll
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\bin\Debug\net8.0\CurrencyConverter.Application.pdb
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\bin\Debug\net8.0\CurrencyConverter.Domain.dll
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\bin\Debug\net8.0\CurrencyConverter.Domain.pdb
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\obj\Debug\net8.0\CurrencyConverter.Application.csproj.AssemblyReference.cache
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\obj\Debug\net8.0\CurrencyConverter.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\obj\Debug\net8.0\CurrencyConverter.Application.AssemblyInfoInputs.cache
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\obj\Debug\net8.0\CurrencyConverter.Application.AssemblyInfo.cs
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\obj\Debug\net8.0\CurrencyConverter.Application.csproj.CoreCompileInputs.cache
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\obj\Debug\net8.0\Currency.FC9E407D.Up2Date
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\obj\Debug\net8.0\CurrencyConverter.Application.dll
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\obj\Debug\net8.0\refint\CurrencyConverter.Application.dll
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\obj\Debug\net8.0\CurrencyConverter.Application.pdb
+F:\CurrencyConverter\Backend\CurrencyConverter.Application\obj\Debug\net8.0\ref\CurrencyConverter.Application.dll
